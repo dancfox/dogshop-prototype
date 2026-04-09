@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription Boxes - DogShop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>🐕 DogShop</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="subscription.html" class="active">Subscriptions</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="profile.html">My Pets</a></li>
+                <li><a href="cart.html" class="cart-link">🛒 Cart (2)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="subscription-hero">
+            <div class="hero-content">
+                <h2>Never Run Out of Essentials</h2>
+                <p>Smart subscription boxes tailored to your dog's needs, delivered right to your door. Save up to 20% and ensure your furry friend always has what they need.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <strong>15,000+</strong>
+                        <span>Happy Subscribers</span>
+                    </div>
+                    <div class="stat">
+                        <strong>98%</strong>
+                        <span>Satisfaction Rate</span>
+                    </div>
+                    <div class="stat">
+                        <strong>20%</strong>
+                        <span>Average Savings</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="placeholder-image">📦 Subscription Box Illustration</div>
+            </div>
+        </section>
+
+        <!-- Subscription Plans -->
+        <section class="subscription-plans">
+            <h3>Choose Your Perfect Plan</h3>
+            <div class="plan-selector">
+                <button class="pet-selector-btn active" data-pet="max">For Max (Golden Retriever)</button>
+                <button class="pet-selector-btn" data-pet="bella">For Bella (German Shepherd)</button>
+                <button class="pet-selector-btn" data-pet="both">For Both Dogs</button>
+            </div>
+
+            <div class="plans-grid">
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h4>Essentials Box</h4>
+                        <div class="plan-price">
+                            <span class="price">$29.99</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <div class="savings">Save 15% vs buying separately</div>
+                    </div>
+                    <div class="plan-features">
+                        <h5>What's Included:</h5>
+                        <ul>
+                            <li>✅ Premium dog food (1 month supply)</li>
+                            <li>✅ 2-3 healthy treats</li>
+                            <li>✅ 1 toy or chew</li>
+                            <li>✅ Health supplement</li>
+                            <li>✅ Free shipping</li>
+                        </ul>
+                    </div>
+                    <div class="plan-customization">
+                        <p><strong>Customized for Max:</strong></p>
+                        <p>Golden Retriever formula, joint support supplements, high-energy toys</p>
+                    </div>
+                    <button class="btn btn-primary plan-btn">Start Subscription</button>
+                </div>
+
+                <div class="plan-card featured">
+                    <div class="plan-badge">Most Popular</div>
+                    <div class="plan-header">
+                        <h4>Complete Care Box</h4>
+                        <div class="plan-price">
+                            <span class="price">$49.99</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <div class="savings">Save 20% vs buying separately</div>
+                    </div>
+                    <div class="plan-features">
+                        <h5>What's Included:</h5>
+                        <ul>
+                            <li>✅ Premium dog food (1 month supply)</li>
+                            <li>✅ 4-5 gourmet treats</li>
+                            <li>✅ 2-3 toys or enrichment items</li>
+                            <li>✅ Health & wellness products</li>
+                            <li>✅ Grooming essentials</li>
+                            <li>✅ Seasonal surprise items</li>
+                            <li>✅ Free shipping & returns</li>
+                        </ul>
+                    </div>
+                    <div class="plan-customization">
+                        <p><strong>Customized for Max:</strong></p>
+                        <p>Breed-specific nutrition, personality-matched toys, seasonal coat care</p>
+                    </div>
+                    <button class="btn btn-primary plan-btn">Start Subscription</button>
+                </div>
+
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h4>Premium Deluxe Box</h4>
+                        <div class="plan-price">
+                            <span class="price">$79.99</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <div class="savings">Save 25% vs buying separately</div>
+                    </div>
+                    <div class="plan-features">
+                        <h5>What's Included:</h5>
+                        <ul>
+                            <li>✅ Premium + artisan dog food</li>
+                            <li>✅ 6-8 gourmet treats & chews</li>
+                            <li>✅ 3-4 premium toys</li>
+                            <li>✅ Complete health regimen</li>
+                            <li>✅ Luxury grooming products</li>
+                            <li>✅ Smart gadgets & accessories</li>
+                            <li>✅ Expert consultation included</li>
+                            <li>✅ Priority support</li>
+                        </ul>
+                    </div>
+                    <div class="plan-customization">
+                        <p><strong>Customized for Max:</strong></p>
+                        <p>Artisan nutrition, smart toys, luxury spa products, vet consultations</p>
+                    </div>
+                    <button class="btn btn-primary plan-btn">Start Subscription</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="how-it-works">
+            <h3>How It Works</h3>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">🐕</div>
+                    <h4>Tell Us About Your Dog</h4>
+                    <p>Share your dog's breed, age, size, personality, and preferences through our detailed quiz.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">🎯</div>
+                    <h4>We Curate Your Box</h4>
+                    <p>Our pet experts select products specifically for your dog's needs and personality.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">📦</div>
+                    <h4>Receive & Enjoy</h4>
+                    <p>Get your personalized box delivered monthly. Rate items to improve future selections.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">🔄</div>
+                    <h4>Adjust Anytime</h4>
+                    <p>Pause, skip, or modify your subscription based on your dog's changing needs.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Current Subscriptions -->
+        <section class="current-subscriptions">
+            <h3>Your Active Subscriptions</h3>
+            <div class="subscription-cards">
+                <div class="subscription-card">
+                    <div class="sub-header">
+                        <div class="sub-info">
+                            <h4>Complete Care Box - Max</h4>
+                            <p>Golden Retriever • Active since March 2024</p>
+                        </div>
+                        <div class="sub-status">
+                            <span class="status-badge active">Active</span>
+                        </div>
+                    </div>
+                    <div class="sub-details">
+                        <div class="detail-item">
+                            <span class="label">Next Delivery:</span>
+                            <span class="value">April 15, 2024</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Frequency:</span>
+                            <span class="value">Monthly</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Price:</span>
+                            <span class="value">$49.99/month</span>
+                        </div>
+                    </div>
+                    <div class="sub-preview">
+                        <h5>Next Box Preview:</h5>
+                        <div class="preview-items">
+                            <span class="preview-item">🦴 Joint Support Food</span>
+                            <span class="preview-item">🎾 Interactive Ball</span>
+                            <span class="preview-item">🥇 Hip & Joint Supplements</span>
+                            <span class="preview-item">+ 3 more items</span>
+                        </div>
+                    </div>
+                    <div class="sub-actions">
+                        <button class="btn btn-secondary btn-small">Modify Box</button>
+                        <button class="btn btn-secondary btn-small">Skip Next</button>
+                        <button class="btn btn-secondary btn-small">Manage</button>
+                    </div>
+                </div>
+
+                <div class="subscription-card">
+                    <div class="sub-header">
+                        <div class="sub-info">
+                            <h4>Essentials Box - Bella</h4>
+                            <p>German Shepherd • Active since January 2024</p>
+                        </div>
+                        <div class="sub-status">
+                            <span class="status-badge paused">Paused</span>
+                        </div>
+                    </div>
+                    <div class="sub-details">
+                        <div class="detail-item">
+                            <span class="label">Paused Until:</span>
+                            <span class="value">May 1, 2024</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Frequency:</span>
+                            <span class="value">Every 6 weeks</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Price:</span>
+                            <span class="value">$29.99/delivery</span>
+                        </div>
+                    </div>
+                    <div class="pause-reason">
+                        <p><strong>Pause Reason:</strong> Traveling for work - will resume when back</p>
+                    </div>
+                    <div class="sub-actions">
+                        <button class="btn btn-primary btn-small">Resume Now</button>
+                        <button class="btn btn-secondary btn-small">Extend Pause</button>
+                        <button class="btn btn-secondary btn-small">Manage</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <h3>What Dog Parents Say</h3>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Max absolutely loves his monthly box! The breed-specific food has improved his coat, and the toys are perfect for his energy level. Worth every penny!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩</div>
+                        <div class="author-info">
+                            <strong>Sarah M.</strong>
+                            <span>Golden Retriever parent</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"The convenience is amazing. I never have to worry about running out of food or treats. Plus, the surprise items always delight both me and Luna!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨</div>
+                        <div class="author-info">
+                            <strong>Mike R.</strong>
+                            <span>Labrador parent</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"The expert curation is spot-on. Every product is high-quality and perfect for my German Shepherd's needs. Highly recommend!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩</div>
+                        <div class="author-info">
+                            <strong>Jennifer L.</strong>
+                            <span>German Shepherd parent</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>DogShop</h4>
+                <p>The first e-commerce platform built specifically for dog lovers.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="products.html">All Products</a></li>
+                    <li><a href="products.html?category=food">Food & Treats</a></li>
+                    <li><a href="products.html?category=toys">Toys & Games</a></li>
+                    <li><a href="products.html?category=health">Health & Wellness</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Community</h4>
+                <ul>
+                    <li><a href="community.html">Forums</a></li>
+                    <li><a href="experts.html">Pet Experts</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="help.html">Help Center</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="shipping.html">Shipping Info</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 DogShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <style>
+        /* Subscription page specific styles */
+        .subscription-hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            padding: 3rem 0;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat strong {
+            display: block;
+            font-size: 2rem;
+            color: #ff6b6b;
+            margin-bottom: 0.25rem;
+        }
+
+        .stat span {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .subscription-plans {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .subscription-plans h3 {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .plan-selector {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+
+        .pet-selector-btn {
+            padding: 0.75rem 1.5rem;
+            border: 2px solid #e0e0e0;
+            background: white;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 600;
+        }
+
+        .pet-selector-btn.active,
+        .pet-selector-btn:hover {
+            background: #ff6b6b;
+            color: white;
+            border-color: #ff6b6b;
+        }
+
+        .plans-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .plan-card {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            position: relative;
+            transition: transform 0.3s;
+        }
+
+        .plan-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .plan-card.featured {
+            border: 3px solid #ff6b6b;
+            transform: scale(1.05);
+        }
+
+        .plan-badge {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #ff6b6b;
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .plan-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .plan-header h4 {
+            color: #2c3e50;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .plan-price {
+            margin-bottom: 0.5rem;
+        }
+
+        .price {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #ff6b6b;
+        }
+
+        .period {
+            color: #666;
+            font-size: 1rem;
+        }
+
+        .savings {
+            color: #28a745;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .plan-features {
+            margin-bottom: 2rem;
+        }
+
+        .plan-features h5 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .plan-features ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .plan-features li {
+            padding: 0.5rem 0;
+            color: #555;
+            font-size: 0.9rem;
+        }
+
+        .plan-customization {
+            background: #f8f9fa;
+            padding: 1rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+        }
+
+        .plan-customization p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .plan-customization p:first-child {
+            margin-bottom: 0.5rem;
+        }
+
+        .plan-btn {
+            width: 100%;
+        }
+
+        .how-it-works {
+            background: white;
+            padding: 4rem 2rem;
+            margin: 4rem 0;
+            border-radius: 20px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .how-it-works h3 {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .step {
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 30px;
+            height: 30px;
+            background: #ff6b6b;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .step-icon {
+            font-size: 3rem;
+            margin: 2rem 0 1rem;
+        }
+
+        .step h4 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .step p {
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .current-subscriptions {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .current-subscriptions h3 {
+            color: #2c3e50;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .subscription-cards {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .subscription-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .sub-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-info h4 {
+            color: #2c3e50;
+            margin-bottom: 0.25rem;
+        }
+
+        .sub-info p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .status-badge {
+            padding: 0.25rem 0.75rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .status-badge.active {
+            background: #e8f5e8;
+            color: #2e7d32;
+        }
+
+        .status-badge.paused {
+            background: #fff3e0;
+            color: #f57c00;
+        }
+
+        .sub-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .detail-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .label {
+            color: #666;
+            font-size: 0.85rem;
+        }
+
+        .value {
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        .sub-preview {
+            background: #f8f9fa;
+            padding: 1rem;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+        }
+
+        .sub-preview h5 {
+            color: #2c3e50;
+            margin-bottom: 0.75rem;
+        }
+
+        .preview-items {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .preview-item {
+            background: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            color: #555;
+        }
+
+        .pause-reason {
+            background: #fff3e0;
+            padding: 1rem;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+        }
+
+        .pause-reason p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #f57c00;
+        }
+
+        .sub-actions {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .testimonials {
+            background: #f8f9fa;
+            padding: 4rem 2rem;
+            margin: 4rem 0;
+        }
+
+        .testimonials h3 {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .testimonial-content {
+            margin-bottom: 1.5rem;
+        }
+
+        .testimonial-content p {
+            color: #555;
+            font-style: italic;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #ff6b6b, #ffa726);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        .author-info strong {
+            display: block;
+            color: #2c3e50;
+            margin-bottom: 0.25rem;
+        }
+
+        .author-info span {
+            color: #666;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 768px) {
+            .subscription-hero {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .hero-stats {
+                justify-content: center;
+            }
+            
+            .plan-selector {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .plans-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .plan-card.featured {
+                transform: none;
+            }
+            
+            .steps-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .sub-details {
+                grid-template-columns: 1fr;
+            }
+            
+            .sub-actions {
+                flex-direction: column;
+            }
+        }
+    </style>
+
+    <script>
+        // Pet selector functionality
+        document.querySelectorAll('.pet-selector-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Remove active class from all buttons
+                document.querySelectorAll('.pet-selector-btn').forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                // Update plan content based on selection
+                const pet = this.dataset.pet;
+                updatePlanContent(pet);
+            });
+        });
+
+        function updatePlanContent(pet) {
+            // In a real app, this would update the plan content based on the selected pet
+            console.log(`Updating plans for: ${pet}`);
+            
+            // For prototype, just show an alert
+            const petNames = {
+                'max': 'Max (Golden Retriever)',
+                'bella': 'Bella (German Shepherd)',
+                'both': 'Both Dogs'
+            };
+            
+            alert(`Plans updated for: ${petNames[pet]}`);
+        }
+
+        // Plan selection
+        document.querySelectorAll('.plan-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const planCard = this.closest('.plan-card');
+                const planName = planCard.querySelector('h4').textContent;
+                alert(`Starting subscription for: ${planName}\n(This is a prototype - in the real app, this would navigate to the subscription setup)`);
+            });
+        });
+    </script>
+</body>
+</html>

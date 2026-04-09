@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - DogShop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>🐕 DogShop</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="subscription.html">Subscriptions</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="profile.html">My Pets</a></li>
+                <li><a href="cart.html" class="cart-link active">🛒 Cart (2)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="cart-container">
+            <div class="cart-content">
+                <div class="cart-header">
+                    <h2>Your Shopping Cart</h2>
+                    <p>2 items for your furry friends</p>
+                </div>
+
+                <!-- Cart Items -->
+                <div class="cart-items">
+                    <div class="cart-item">
+                        <div class="item-image">🦴</div>
+                        <div class="item-details">
+                            <h3>Premium Dog Food - Golden Retriever Formula</h3>
+                            <p class="item-description">Specially formulated for Golden Retrievers with joint support</p>
+                            <div class="item-badges">
+                                <span class="badge expert-approved">✓ Expert Approved</span>
+                                <span class="badge breed-specific">For Max</span>
+                            </div>
+                            <div class="item-meta">
+                                <span class="item-sku">SKU: DOG-FOOD-GR-001</span>
+                                <span class="item-stock">✅ In Stock</span>
+                            </div>
+                        </div>
+                        <div class="item-controls">
+                            <div class="quantity-control">
+                                <button class="qty-btn" onclick="updateQuantity('item1', -1)">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn" onclick="updateQuantity('item1', 1)">+</button>
+                            </div>
+                            <div class="item-price">$49.99</div>
+                            <button class="remove-btn" onclick="removeItem('item1')">🗑️</button>
+                        </div>
+                    </div>
+
+                    <div class="cart-item">
+                        <div class="item-image">🎾</div>
+                        <div class="item-details">
+                            <h3>Interactive Smart Ball</h3>
+                            <p class="item-description">AI-powered ball that adapts to your dog's play style</p>
+                            <div class="item-badges">
+                                <span class="badge smart-gadget">Smart Tech</span>
+                                <span class="badge trending">🔥 Trending</span>
+                            </div>
+                            <div class="item-meta">
+                                <span class="item-sku">SKU: TOY-SMART-001</span>
+                                <span class="item-stock">✅ In Stock</span>
+                            </div>
+                        </div>
+                        <div class="item-controls">
+                            <div class="quantity-control">
+                                <button class="qty-btn" onclick="updateQuantity('item2', -1)">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn" onclick="updateQuantity('item2', 1)">+</button>
+                            </div>
+                            <div class="item-price">$34.99</div>
+                            <button class="remove-btn" onclick="removeItem('item2')">🗑️</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recommendations -->
+                <div class="cart-recommendations">
+                    <h3>Frequently Bought Together</h3>
+                    <div class="recommendation-items">
+                        <div class="rec-item">
+                            <div class="rec-image">🥇</div>
+                            <div class="rec-info">
+                                <h4>Joint Health Supplements</h4>
+                                <p>Perfect complement to Max's food</p>
+                                <span class="rec-price">$24.99</span>
+                            </div>
+                            <button class="btn btn-small btn-secondary">Add to Cart</button>
+                        </div>
+                        <div class="rec-item">
+                            <div class="rec-image">🎮</div>
+                            <div class="rec-info">
+                                <h4>Mental Stimulation Puzzle</h4>
+                                <p>Great with the smart ball</p>
+                                <span class="rec-price">$18.99</span>
+                            </div>
+                            <button class="btn btn-small btn-secondary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cart Actions -->
+                <div class="cart-actions">
+                    <a href="products.html" class="btn btn-secondary">← Continue Shopping</a>
+                    <button class="btn btn-primary" onclick="proceedToCheckout()">Proceed to Checkout →</button>
+                </div>
+            </div>
+
+            <!-- Cart Summary -->
+            <div class="cart-summary">
+                <div class="summary-card">
+                    <h3>Order Summary</h3>
+                    
+                    <div class="summary-line">
+                        <span>Subtotal (2 items)</span>
+                        <span>$84.98</span>
+                    </div>
+                    
+                    <div class="summary-line">
+                        <span>Shipping</span>
+                        <span class="free-shipping">FREE</span>
+                    </div>
+                    
+                    <div class="summary-line">
+                        <span>Tax (estimated)</span>
+                        <span>$6.80</span>
+                    </div>
+                    
+                    <div class="summary-divider"></div>
+                    
+                    <div class="summary-line total">
+                        <span>Total</span>
+                        <span>$91.78</span>
+                    </div>
+
+                    <div class="shipping-info">
+                        <div class="shipping-badge">🚚 FREE shipping on orders over $50</div>
+                        <p>Estimated delivery: 2-3 business days</p>
+                    </div>
+
+                    <button class="btn btn-primary btn-large checkout-btn" onclick="proceedToCheckout()">
+                        Secure Checkout
+                    </button>
+
+                    <div class="payment-methods">
+                        <p>We accept:</p>
+                        <div class="payment-icons">
+                            <span>💳</span>
+                            <span>🏦</span>
+                            <span>📱</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Subscription Offer -->
+                <div class="subscription-offer">
+                    <div class="offer-header">
+                        <h4>💡 Save with Subscription</h4>
+                    </div>
+                    <div class="offer-content">
+                        <p>Get these items delivered automatically and save 15%</p>
+                        <div class="subscription-options">
+                            <label class="sub-option">
+                                <input type="radio" name="subscription" value="monthly">
+                                <span>Monthly - Save 10%</span>
+                            </label>
+                            <label class="sub-option">
+                                <input type="radio" name="subscription" value="bimonthly">
+                                <span>Every 2 months - Save 15%</span>
+                            </label>
+                        </div>
+                        <button class="btn btn-secondary btn-small">Convert to Subscription</button>
+                    </div>
+                </div>
+
+                <!-- Trust Signals -->
+                <div class="trust-signals">
+                    <div class="trust-item">
+                        <span class="trust-icon">🔒</span>
+                        <span>Secure Checkout</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-icon">↩️</span>
+                        <span>30-Day Returns</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-icon">✅</span>
+                        <span>Expert Approved</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>DogShop</h4>
+                <p>The first e-commerce platform built specifically for dog lovers.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="products.html">All Products</a></li>
+                    <li><a href="products.html?category=food">Food & Treats</a></li>
+                    <li><a href="products.html?category=toys">Toys & Games</a></li>
+                    <li><a href="products.html?category=health">Health & Wellness</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Community</h4>
+                <ul>
+                    <li><a href="community.html">Forums</a></li>
+                    <li><a href="experts.html">Pet Experts</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="help.html">Help Center</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="shipping.html">Shipping Info</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 DogShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <style>
+        /* Cart specific styles */
+        .cart-container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 2rem;
+            padding: 0 2rem;
+        }
+
+        .cart-content {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .cart-header {
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .cart-header h2 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        .cart-header p {
+            color: #666;
+        }
+
+        .cart-items {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .cart-item {
+            display: grid;
+            grid-template-columns: 80px 1fr auto;
+            gap: 1rem;
+            padding: 1.5rem;
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            transition: box-shadow 0.3s;
+        }
+
+        .cart-item:hover {
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+
+        .item-image {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+            border: 2px dashed #ff9800;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: #f57c00;
+        }
+
+        .item-details h3 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .item-description {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .item-badges {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .item-meta {
+            display: flex;
+            gap: 1rem;
+            font-size: 0.8rem;
+            color: #999;
+        }
+
+        .item-stock {
+            color: #28a745;
+        }
+
+        .item-controls {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 1rem;
+        }
+
+        .quantity-control {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 0.25rem;
+        }
+
+        .qty-btn {
+            background: none;
+            border: none;
+            width: 30px;
+            height: 30px;
+            border-radius: 4px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .qty-btn:hover {
+            background: #f0f0f0;
+        }
+
+        .quantity {
+            min-width: 30px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .item-price {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #ff6b6b;
+        }
+
+        .remove-btn {
+            background: none;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 0.5rem;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .remove-btn:hover {
+            background: #fee;
+            border-color: #f56565;
+        }
+
+        .cart-recommendations {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .cart-recommendations h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .recommendation-items {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .rec-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+
+        .rec-image {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #e8f5e8, #c8e6c9);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .rec-info {
+            flex: 1;
+        }
+
+        .rec-info h4 {
+            color: #2c3e50;
+            margin-bottom: 0.25rem;
+            font-size: 1rem;
+        }
+
+        .rec-info p {
+            color: #666;
+            font-size: 0.85rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .rec-price {
+            color: #ff6b6b;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .cart-actions {
+            display: flex;
+            justify-content: space-between;
+            padding-top: 2rem;
+            border-top: 1px solid #f0f0f0;
+        }
+
+        .cart-summary {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .summary-card,
+        .subscription-offer,
+        .trust-signals {
+            background: white;
+            border-radius: 15px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .summary-card h3 {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .summary-line {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        .summary-line.total {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .free-shipping {
+            color: #28a745;
+            font-weight: 600;
+        }
+
+        .summary-divider {
+            height: 1px;
+            background: #e0e0e0;
+            margin: 1rem 0;
+        }
+
+        .shipping-info {
+            background: #f0f8ff;
+            padding: 1rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+            text-align: center;
+        }
+
+        .shipping-badge {
+            background: #28a745;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 0.5rem;
+        }
+
+        .shipping-info p {
+            color: #666;
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            margin: 1rem 0;
+        }
+
+        .payment-methods {
+            text-align: center;
+            margin-top: 1rem;
+        }
+
+        .payment-methods p {
+            color: #666;
+            font-size: 0.85rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .payment-icons {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            font-size: 1.5rem;
+        }
+
+        .subscription-offer {
+            border-left: 4px solid #ffa726;
+        }
+
+        .offer-header h4 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .offer-content p {
+            color: #666;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+
+        .subscription-options {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .sub-option {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+            font-size: 0.9rem;
+        }
+
+        .trust-signals {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .trust-icon {
+            font-size: 1.2rem;
+        }
+
+        @media (max-width: 768px) {
+            .cart-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .cart-item {
+                grid-template-columns: 60px 1fr;
+                grid-template-rows: auto auto;
+            }
+            
+            .item-controls {
+                grid-column: 1 / -1;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+                margin-top: 1rem;
+                padding-top: 1rem;
+                border-top: 1px solid #f0f0f0;
+            }
+            
+            .cart-actions {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+
+    <script>
+        function updateQuantity(itemId, change) {
+            const quantityElement = document.querySelector(`#${itemId} .quantity`) || 
+                                  document.querySelectorAll('.quantity')[itemId === 'item1' ? 0 : 1];
+            let currentQuantity = parseInt(quantityElement.textContent);
+            let newQuantity = Math.max(1, currentQuantity + change);
+            quantityElement.textContent = newQuantity;
+            
+            // Update totals (simplified for prototype)
+            updateTotals();
+        }
+
+        function removeItem(itemId) {
+            if (confirm('Are you sure you want to remove this item from your cart?')) {
+                alert(`Item removed! (In the real app, ${itemId} would be removed from cart)`);
+                // In real app, would remove the item and update totals
+            }
+        }
+
+        function updateTotals() {
+            // Simplified total calculation for prototype
+            const quantities = Array.from(document.querySelectorAll('.quantity')).map(el => parseInt(el.textContent));
+            const prices = [49.99, 34.99];
+            const subtotal = quantities.reduce((sum, qty, index) => sum + (qty * prices[index]), 0);
+            const tax = subtotal * 0.08;
+            const total = subtotal + tax;
+            
+            // Update display (in real app, would update all relevant elements)
+            console.log(`Updated totals: Subtotal: $${subtotal.toFixed(2)}, Total: $${total.toFixed(2)}`);
+        }
+
+        function proceedToCheckout() {
+            alert('Proceeding to checkout... (This is a prototype - in the real app, this would navigate to the checkout page)');
+        }
+    </script>
+</body>
+</html>

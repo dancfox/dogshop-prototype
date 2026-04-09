@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Pets - DogShop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>🐕 DogShop</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="subscription.html">Subscriptions</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="profile.html" class="active">My Pets</a></li>
+                <li><a href="cart.html" class="cart-link">🛒 Cart (2)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="profile-container">
+            <!-- Sidebar Navigation -->
+            <div class="profile-sidebar">
+                <div class="user-info">
+                    <div class="user-avatar">👤</div>
+                    <h3>Sarah Johnson</h3>
+                    <p>Dog Parent since 2020</p>
+                </div>
+                
+                <nav class="profile-nav">
+                    <a href="#pets" class="nav-item active">🐕 My Pets</a>
+                    <a href="#orders" class="nav-item">📦 Order History</a>
+                    <a href="#subscriptions" class="nav-item">🔄 Subscriptions</a>
+                    <a href="#recommendations" class="nav-item">⭐ Recommendations</a>
+                    <a href="#community" class="nav-item">👥 Community Activity</a>
+                    <a href="#settings" class="nav-item">⚙️ Account Settings</a>
+                </nav>
+            </div>
+
+            <!-- Main Content -->
+            <div class="profile-content">
+                <div class="content-header">
+                    <h2>My Pets</h2>
+                    <button class="btn btn-primary">+ Add New Pet</button>
+                </div>
+
+                <!-- Pet Profiles -->
+                <div class="pets-grid">
+                    <div class="pet-card">
+                        <div class="pet-header">
+                            <div class="pet-photo">🐕</div>
+                            <div class="pet-basic-info">
+                                <h3>Max</h3>
+                                <p class="pet-breed">Golden Retriever</p>
+                                <p class="pet-age">3 years old • Male • 65 lbs</p>
+                            </div>
+                            <button class="edit-btn">✏️</button>
+                        </div>
+                        
+                        <div class="pet-details">
+                            <div class="detail-section">
+                                <h4>Personality Traits</h4>
+                                <div class="traits">
+                                    <span class="trait">Energetic (9/10)</span>
+                                    <span class="trait">Friendly (10/10)</span>
+                                    <span class="trait">Intelligent (8/10)</span>
+                                    <span class="trait">Playful (9/10)</span>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-section">
+                                <h4>Health Information</h4>
+                                <div class="health-info">
+                                    <p>✅ Up to date on vaccinations</p>
+                                    <p>⚠️ Mild hip dysplasia - requires joint supplements</p>
+                                    <p>🏥 Last vet visit: March 15, 2024</p>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-section">
+                                <h4>Preferences & Allergies</h4>
+                                <div class="preferences">
+                                    <p><strong>Loves:</strong> Tennis balls, swimming, peanut butter treats</p>
+                                    <p><strong>Allergies:</strong> Chicken, wheat</p>
+                                    <p><strong>Activity Level:</strong> High - needs 2+ hours daily exercise</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="pet-actions">
+                            <a href="products.html?pet=max" class="btn btn-secondary">Shop for Max</a>
+                            <a href="quiz.html?pet=max" class="btn btn-primary">Retake Personality Quiz</a>
+                        </div>
+                    </div>
+
+                    <div class="pet-card">
+                        <div class="pet-header">
+                            <div class="pet-photo">🐕‍🦺</div>
+                            <div class="pet-basic-info">
+                                <h3>Bella</h3>
+                                <p class="pet-breed">German Shepherd</p>
+                                <p class="pet-age">5 years old • Female • 55 lbs</p>
+                            </div>
+                            <button class="edit-btn">✏️</button>
+                        </div>
+                        
+                        <div class="pet-details">
+                            <div class="detail-section">
+                                <h4>Personality Traits</h4>
+                                <div class="traits">
+                                    <span class="trait">Protective (10/10)</span>
+                                    <span class="trait">Loyal (10/10)</span>
+                                    <span class="trait">Intelligent (10/10)</span>
+                                    <span class="trait">Calm (7/10)</span>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-section">
+                                <h4>Health Information</h4>
+                                <div class="health-info">
+                                    <p>✅ Excellent health - no known issues</p>
+                                    <p>💊 Takes daily joint supplements as prevention</p>
+                                    <p>🏥 Last vet visit: February 28, 2024</p>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-section">
+                                <h4>Preferences & Allergies</h4>
+                                <div class="preferences">
+                                    <p><strong>Loves:</strong> Puzzle toys, training sessions, beef treats</p>
+                                    <p><strong>Allergies:</strong> None known</p>
+                                    <p><strong>Activity Level:</strong> Moderate - enjoys daily walks and mental stimulation</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="pet-actions">
+                            <a href="products.html?pet=bella" class="btn btn-secondary">Shop for Bella</a>
+                            <a href="quiz.html?pet=bella" class="btn btn-primary">Retake Personality Quiz</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recommendations Section -->
+                <div class="recommendations-section">
+                    <h3>Personalized Recommendations</h3>
+                    <div class="recommendation-tabs">
+                        <button class="tab-btn active">For Max</button>
+                        <button class="tab-btn">For Bella</button>
+                        <button class="tab-btn">Both Dogs</button>
+                    </div>
+                    
+                    <div class="recommendations-grid">
+                        <div class="recommendation-card">
+                            <div class="rec-product">
+                                <div class="product-image">🦴</div>
+                                <div class="product-info">
+                                    <h4>Joint Support Treats</h4>
+                                    <p>Perfect for Max's hip dysplasia</p>
+                                    <span class="price">$19.99</span>
+                                </div>
+                            </div>
+                            <div class="rec-reason">
+                                <p><strong>Why we recommend this:</strong> Based on Max's health condition and Golden Retriever breed tendencies.</p>
+                            </div>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                        
+                        <div class="recommendation-card">
+                            <div class="rec-product">
+                                <div class="product-image">🎾</div>
+                                <div class="product-info">
+                                    <h4>Floating Tennis Ball Set</h4>
+                                    <p>Great for Max's swimming sessions</p>
+                                    <span class="price">$12.99</span>
+                                </div>
+                            </div>
+                            <div class="rec-reason">
+                                <p><strong>Why we recommend this:</strong> Max loves tennis balls and swimming - these combine both interests!</p>
+                            </div>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                        
+                        <div class="recommendation-card">
+                            <div class="rec-product">
+                                <div class="product-image">🥜</div>
+                                <div class="product-info">
+                                    <h4>Grain-Free Peanut Butter Treats</h4>
+                                    <p>Wheat-free for Max's allergies</p>
+                                    <span class="price">$8.99</span>
+                                </div>
+                            </div>
+                            <div class="rec-reason">
+                                <p><strong>Why we recommend this:</strong> Matches Max's love for peanut butter while avoiding his wheat allergy.</p>
+                            </div>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Health Tracking -->
+                <div class="health-tracking">
+                    <h3>Health & Activity Tracking</h3>
+                    <div class="health-cards">
+                        <div class="health-card">
+                            <h4>Max's Health Summary</h4>
+                            <div class="health-metrics">
+                                <div class="metric">
+                                    <span class="metric-label">Weight Trend</span>
+                                    <span class="metric-value">65 lbs ↗️ (+2 lbs this month)</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-label">Exercise Goal</span>
+                                    <span class="metric-value">85% achieved this week</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-label">Next Vet Visit</span>
+                                    <span class="metric-value">Due in 3 months</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="health-card">
+                            <h4>Bella's Health Summary</h4>
+                            <div class="health-metrics">
+                                <div class="metric">
+                                    <span class="metric-label">Weight Trend</span>
+                                    <span class="metric-value">55 lbs ➡️ (stable)</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-label">Exercise Goal</span>
+                                    <span class="metric-value">92% achieved this week</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-label">Next Vet Visit</span>
+                                    <span class="metric-value">Due in 4 months</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>DogShop</h4>
+                <p>The first e-commerce platform built specifically for dog lovers.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="products.html">All Products</a></li>
+                    <li><a href="products.html?category=food">Food & Treats</a></li>
+                    <li><a href="products.html?category=toys">Toys & Games</a></li>
+                    <li><a href="products.html?category=health">Health & Wellness</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Community</h4>
+                <ul>
+                    <li><a href="community.html">Forums</a></li>
+                    <li><a href="experts.html">Pet Experts</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="help.html">Help Center</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="shipping.html">Shipping Info</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 DogShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <style>
+        /* Profile page specific styles */
+        .profile-container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 2rem;
+            padding: 0 2rem;
+        }
+
+        .profile-sidebar {
+            background: white;
+            border-radius: 15px;
+            padding: 1.5rem;
+            height: fit-content;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .user-info {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .user-avatar {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #ff6b6b, #ffa726);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 1rem;
+            color: white;
+        }
+
+        .user-info h3 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        .user-info p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .profile-nav {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .nav-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1rem;
+            color: #666;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+
+        .nav-item:hover,
+        .nav-item.active {
+            background: #f0f8ff;
+            color: #2196f3;
+        }
+
+        .profile-content {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .content-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .content-header h2 {
+            color: #2c3e50;
+        }
+
+        .pets-grid {
+            display: grid;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .pet-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 1.5rem;
+            transition: transform 0.3s;
+        }
+
+        .pet-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .pet-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .pet-photo {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+        }
+
+        .pet-basic-info {
+            flex: 1;
+        }
+
+        .pet-basic-info h3 {
+            color: #2c3e50;
+            margin-bottom: 0.25rem;
+        }
+
+        .pet-breed {
+            color: #ff6b6b;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .pet-age {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .edit-btn {
+            background: none;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 0.5rem;
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: all 0.3s;
+        }
+
+        .edit-btn:hover {
+            background: #f0f0f0;
+        }
+
+        .pet-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .detail-section h4 {
+            color: #2c3e50;
+            margin-bottom: 0.75rem;
+            font-size: 1rem;
+        }
+
+        .traits {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .trait {
+            background: #f0f8ff;
+            color: #2196f3;
+            padding: 0.25rem 0.75rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .health-info p,
+        .preferences p {
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+
+        .pet-actions {
+            display: flex;
+            gap: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid #f0f0f0;
+        }
+
+        .recommendations-section {
+            margin-bottom: 3rem;
+        }
+
+        .recommendations-section h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .recommendation-tabs {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .tab-btn {
+            padding: 0.5rem 1rem;
+            border: 1px solid #ddd;
+            background: white;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .tab-btn.active,
+        .tab-btn:hover {
+            background: #ff6b6b;
+            color: white;
+            border-color: #ff6b6b;
+        }
+
+        .recommendations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .recommendation-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 1rem;
+            background: #fafafa;
+        }
+
+        .rec-product {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .rec-product .product-image {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .product-info h4 {
+            color: #2c3e50;
+            margin-bottom: 0.25rem;
+            font-size: 1rem;
+        }
+
+        .product-info p {
+            color: #666;
+            font-size: 0.85rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .price {
+            color: #ff6b6b;
+            font-weight: bold;
+        }
+
+        .rec-reason {
+            background: white;
+            padding: 0.75rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+
+        .rec-reason p {
+            font-size: 0.85rem;
+            color: #555;
+            margin: 0;
+        }
+
+        .health-tracking h3 {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+        }
+
+        .health-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .health-card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 1.5rem;
+            border-left: 4px solid #28a745;
+        }
+
+        .health-card h4 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .health-metrics {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .metric {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .metric-label {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .metric-value {
+            color: #2c3e50;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .profile-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .pet-details {
+                grid-template-columns: 1fr;
+            }
+            
+            .pet-actions {
+                flex-direction: column;
+            }
+            
+            .recommendations-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</body>
+</html>

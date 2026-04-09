@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - DogShop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>🐕 DogShop</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="subscription.html">Subscriptions</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="profile.html">My Pets</a></li>
+                <li><a href="cart.html" class="cart-link">🛒 Cart (2)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Search and Filters -->
+        <section class="search-section">
+            <div class="search-container">
+                <h2>Find Perfect Products for Your Dog</h2>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search for products..." class="search-input">
+                    <button class="search-btn">🔍</button>
+                </div>
+                
+                <div class="quick-filters">
+                    <button class="filter-btn active">All Products</button>
+                    <button class="filter-btn">Food & Treats</button>
+                    <button class="filter-btn">Toys & Games</button>
+                    <button class="filter-btn">Health & Wellness</button>
+                    <button class="filter-btn">Smart Gadgets</button>
+                    <button class="filter-btn">Artisan Made</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filters Sidebar and Products -->
+        <section class="products-section">
+            <div class="filters-sidebar">
+                <h3>Filters</h3>
+                
+                <div class="filter-group">
+                    <h4>For My Pet</h4>
+                    <div class="pet-selector">
+                        <div class="pet-option selected">
+                            <img src="#" alt="Max" class="pet-avatar">🐕
+                            <span>Max (Golden Retriever)</span>
+                        </div>
+                        <div class="pet-option">
+                            <img src="#" alt="Bella" class="pet-avatar">🐕‍🦺
+                            <span>Bella (German Shepherd)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Price Range</h4>
+                    <div class="price-range">
+                        <input type="range" min="0" max="200" value="100" class="price-slider">
+                        <div class="price-labels">
+                            <span>$0</span>
+                            <span>$200+</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Product Type</h4>
+                    <label class="checkbox-label">
+                        <input type="checkbox" checked> Expert Approved
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox"> Breed Specific
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox"> Artisan Made
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox"> Smart Technology
+                    </label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Brand</h4>
+                    <label class="checkbox-label">
+                        <input type="checkbox"> PawPerfect
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox"> TailWaggers
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox"> SmartPaws
+                    </label>
+                </div>
+            </div>
+
+            <div class="products-content">
+                <div class="products-header">
+                    <div class="results-info">
+                        <span>Showing 24 of 156 products</span>
+                    </div>
+                    <div class="sort-options">
+                        <select class="sort-select">
+                            <option>Recommended for Max</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                            <option>Customer Rating</option>
+                            <option>Newest First</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">🦴 Premium Food</div>
+                        <h4>Premium Dog Food - Golden Retriever Formula</h4>
+                        <p class="product-description">Specially formulated for Golden Retrievers with joint support and coat health nutrients.</p>
+                        <p class="product-price">$49.99</p>
+                        <div class="product-badges">
+                            <span class="badge expert-approved">✓ Expert Approved</span>
+                            <span class="badge breed-specific">Golden Retriever</span>
+                        </div>
+                        <div class="product-actions">
+                            <a href="product-detail.html" class="btn btn-secondary btn-small">View Details</a>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">🎾 Smart Ball</div>
+                        <h4>Interactive Smart Ball</h4>
+                        <p class="product-description">AI-powered ball that adapts to your dog's play style and energy level.</p>
+                        <p class="product-price">$34.99</p>
+                        <div class="product-badges">
+                            <span class="badge trending">🔥 Trending</span>
+                            <span class="badge smart-gadget">Smart Tech</span>
+                        </div>
+                        <div class="product-actions">
+                            <a href="product-detail.html" class="btn btn-secondary btn-small">View Details</a>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">🏠 Wooden Bed</div>
+                        <h4>Artisan Wooden Dog Bed</h4>
+                        <p class="product-description">Handcrafted from sustainable oak with orthopedic memory foam cushion.</p>
+                        <p class="product-price">$129.99</p>
+                        <div class="product-badges">
+                            <span class="badge artisan">🎨 Artisan Made</span>
+                            <span class="badge local">📍 Local</span>
+                        </div>
+                        <div class="product-actions">
+                            <a href="product-detail.html" class="btn btn-secondary btn-small">View Details</a>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">🥇 Supplements</div>
+                        <h4>Joint Health Supplements</h4>
+                        <p class="product-description">Veterinarian-formulated glucosamine and chondroitin for large breed dogs.</p>
+                        <p class="product-price">$24.99</p>
+                        <div class="product-badges">
+                            <span class="badge expert-approved">✓ Expert Approved</span>
+                            <span class="badge breed-specific">Large Breeds</span>
+                        </div>
+                        <div class="product-actions">
+                            <a href="product-detail.html" class="btn btn-secondary btn-small">View Details</a>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">🎮 Puzzle Toy</div>
+                        <h4>Mental Stimulation Puzzle</h4>
+                        <p class="product-description">Level 3 difficulty puzzle toy to keep intelligent breeds mentally engaged.</p>
+                        <p class="product-price">$18.99</p>
+                        <div class="product-badges">
+                            <span class="badge recommended">⭐ Recommended</span>
+                        </div>
+                        <div class="product-actions">
+                            <a href="product-detail.html" class="btn btn-secondary btn-small">View Details</a>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">📱 GPS Tracker</div>
+                        <h4>Smart GPS Collar</h4>
+                        <p class="product-description">Real-time location tracking with activity monitoring and health insights.</p>
+                        <p class="product-price">$89.99</p>
+                        <div class="product-badges">
+                            <span class="badge smart-gadget">Smart Tech</span>
+                            <span class="badge trending">🔥 Trending</span>
+                        </div>
+                        <div class="product-actions">
+                            <a href="product-detail.html" class="btn btn-secondary btn-small">View Details</a>
+                            <button class="btn btn-primary btn-small">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pagination">
+                    <button class="page-btn">← Previous</button>
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                    <button class="page-btn">Next →</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>DogShop</h4>
+                <p>The first e-commerce platform built specifically for dog lovers.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="products.html">All Products</a></li>
+                    <li><a href="products.html?category=food">Food & Treats</a></li>
+                    <li><a href="products.html?category=toys">Toys & Games</a></li>
+                    <li><a href="products.html?category=health">Health & Wellness</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Community</h4>
+                <ul>
+                    <li><a href="community.html">Forums</a></li>
+                    <li><a href="experts.html">Pet Experts</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="help.html">Help Center</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="shipping.html">Shipping Info</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 DogShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <style>
+        /* Additional styles for products page */
+        .search-section {
+            background: white;
+            padding: 2rem 0;
+            margin-bottom: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .search-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            text-align: center;
+        }
+
+        .search-container h2 {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+        }
+
+        .search-bar {
+            display: flex;
+            max-width: 500px;
+            margin: 0 auto 2rem;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .search-input {
+            flex: 1;
+            padding: 1rem 1.5rem;
+            border: none;
+            font-size: 1rem;
+        }
+
+        .search-btn {
+            background: linear-gradient(135deg, #ff6b6b, #ffa726);
+            color: white;
+            border: none;
+            padding: 1rem 1.5rem;
+            cursor: pointer;
+            font-size: 1.2rem;
+        }
+
+        .quick-filters {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.5rem 1rem;
+            border: 2px solid #e0e0e0;
+            background: white;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: #ff6b6b;
+            color: white;
+            border-color: #ff6b6b;
+        }
+
+        .products-section {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .filters-sidebar {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            height: fit-content;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .filters-sidebar h3 {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .filter-group {
+            margin-bottom: 2rem;
+        }
+
+        .filter-group h4 {
+            color: #555;
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+
+        .pet-selector {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .pet-option {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .pet-option:hover,
+        .pet-option.selected {
+            background: #f0f8ff;
+            border: 1px solid #2196f3;
+        }
+
+        .pet-avatar {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            font-size: 1.2rem;
+        }
+
+        .price-range {
+            margin-bottom: 1rem;
+        }
+
+        .price-slider {
+            width: 100%;
+            margin-bottom: 0.5rem;
+        }
+
+        .price-labels {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .checkbox-label {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.5rem;
+            cursor: pointer;
+        }
+
+        .products-content {
+            background: white;
+            border-radius: 15px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .products-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .results-info {
+            color: #666;
+        }
+
+        .sort-select {
+            padding: 0.5rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: white;
+        }
+
+        .product-actions {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .product-actions .btn {
+            flex: 1;
+            text-align: center;
+        }
+
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 2rem;
+        }
+
+        .page-btn {
+            padding: 0.5rem 1rem;
+            border: 1px solid #ddd;
+            background: white;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .page-btn.active,
+        .page-btn:hover {
+            background: #ff6b6b;
+            color: white;
+            border-color: #ff6b6b;
+        }
+
+        .recommended {
+            background: #fff8e1;
+            color: #f57f17;
+        }
+
+        @media (max-width: 768px) {
+            .products-section {
+                grid-template-columns: 1fr;
+            }
+            
+            .filters-sidebar {
+                order: 2;
+            }
+            
+            .products-content {
+                order: 1;
+            }
+        }
+    </style>
+</body>
+</html>
